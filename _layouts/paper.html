@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <style>
+    .author {
+      margin-bottom: 20px;
+    }
+
+    .author-name {
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .author-unit {
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>{{page.title}}</title>
+
+  <link rel="icon" media="(prefers-color-scheme:dark)" href="./assets/img/favicon.png" type="image/png" />
+  <link rel="icon" media="(prefers-color-scheme:light)" href="./assets/img/favicon.png" type="image/png" />
+
+  <script src="./assets/js/favicon-switcher.js" type="application/javascript"></script>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/nav.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <div class="wrapper">
+
+    <section>
+      <br>
+      <!-- <br> -->
+      <h2 class="project-name" style="font-weight:normal; font-size: 167%;" align="center">{{page.title}}</h2>
+
+      <div class="row justify-content-around pl-4 pr-4">
+        <h4 style="font-weight:normal" align="center">
+          {% for items in page.author%}
+          <!-- {% for item in items %} -->
+          <div class="author">
+            <a class="author-name">{{item[0]}}</a>
+            <a class="author-unit">{{item[1]}}</a>
+          </div>
+          <!-- {% endfor %} -->
+          {% endfor %}
+          <!-- <a href="" target="_blank">xxx<sup><i class="fa-regular fa-envelope fa-xs"></i></sup></a> &nbsp; -->
+        </h4>
+
+        {% if page.conf_link %}
+        <h5 style="font-weight:normal;" align="center">
+          <a href={{page.conf_link}} target="_blank">
+            <I>
+              <autocolor>
+                {{page.conf_name}}
+              </autocolor>
+            </I>
+          </a>
+        </h5>
+        {% endif %}
+
+
+        <div class="cta">
+          {% if page.paper_link %}
+          <a href={{page.paper_link}} role="button"><i class="fas fa-file-pdf"></i> Paper</a>
+          {% endif %}
+
+          {% if page.code_link %}
+          <a href={{page.code_link}} role="button"><i class="fab fa-github"></i> Code</a>
+          {% endif %}
+
+          {% if page.data_link %}
+          <a href={{page.data_link}} role="button"><i class="fa-solid fa-database"></i> Dataset</a>
+          {% endif %}
+
+        </div>
+        {{ content }}
+
+</body>
+
+</html>
