@@ -1,22 +1,96 @@
 main:
+  - title: "Halo: A Hybrid PMem-DRAM Persistent Hash Index with Fast Recovery"
+    authors: Daokun Hu*, Zhiwen Chen*, Wenkui Che, Jianhua sun, Hao Chen 
+    conference_short: SIGMOD
+    conference: Proceedings of the 2022 International Conference on Management of Data <strong>(SIGMOD)</strong>, 2022.
+    pdf: https://dl.acm.org/doi/10.1145/3514221.3517884
+    code: https://github.com/HNUSystemsLab/Halo
+    bibtex: ./papers/Halo/bib.txt
+    image: ./papers/Halo/micro.png
+    detail: ./papers/Halo/paper.html
+    # notes: Published
+    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
-  - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
-    authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
-    conference_short: MICCAI
-    conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2023.
-    pdf: https://arxiv.org/pdf/2306.00988.pdf
-    code: https://github.com/MrGiovanni/ContinualLearning
-    bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/teaser_example_2.png
-    notes: Early Accept
+  - title: "Persistent memory hash indexes: an experimental evaluation"
+    authors: Daokun Hu*, Zhiwen Chen*, Jianbing Wu, Jianhua sun, Hao Chen 
+    conference_short: VLDB
+    conference: Proceedings of the VLDB Endowment <strong>(VLDB)</strong>, 2021.
+    pdf: https://dl.acm.org/doi/abs/10.14778/3446095.3446101
+    code: https://github.com/HNUSystemsLab/HashEvaluation
+    bibtex: ./papers/HashBench/bib.txt
+    image: ./papers/HashBench/micro.png
+    detail: ./papers/HashBench/paper.html
+    # notes: Accepted
+    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
-  - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
-    authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
-    conference_short: CVPR
-    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-    pdf: https://arxiv.org/pdf/2002.10211.pdf
-    code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
-    notes: Oral Presentation
-    image: ./assets/img/teaser_example.png
+  - title: "A quantitative evaluation of persistent memory hash indexes"
+    authors: Zhiwen Chen*, Daokun Hu*, Wenkui Che, Jianhua Sun, Hao Chen  
+    conference_short: VLDBJ
+    conference: The VLDB Journal.
+    pdf: https://link.springer.com/article/10.1007/s00778-023-00812-1
+    code: https://github.com/HNUSystemsLab/HashEvaluation
+    bibtex: ./papers/VLDBJ-Hash/bib.txt
+    image: ./papers/VLDBJ-Hash/micro.png
+    detail: https://link.springer.com/article/10.1007/s00778-023-00812-1
+    # notes: Accepted
+    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
+
+  - title: "TLB-pilot: Mitigating TLB Contention Attack on GPUs with Microarchitecture-Aware Scheduling"
+    authors: Bang Di*, Daokun Hu*, Zhen Xie, Jianhua Sun, Hao Chen, Jinkui Ren, Dong Li  
+    conference_short: TACO
+    conference: ACM Transactions on Architecture and Code Optimization <strong>(TACO)</strong>.
+    pdf: https://dl.acm.org/doi/full/10.1145/3491218
+    code: https://github.com/qzpm7193/TLB_pilot
+    bibtex: ./papers/TLB-pilot/bib.txt
+    image: ./papers/TLB-pilot/micro.png
+    detail: https://dl.acm.org/doi/full/10.1145/3491218
+    # notes: Accepted
+    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
+
+  - title: "On the performance intricacies of persistent memory aware storage engines"
+    authors: Zhiwen Chen*, Wenkui Che*, Daokun Hu, Xin He, Jianhua Sun, Hao Chen 
+    conference_short: TKDE
+    conference: IEEE Transactions on Knowledge and Data Engineering <strong>(TKDE)</strong>.
+    pdf: https://ieeexplore.ieee.org/abstract/document/10091894
+    code: https://github.com/HNUSystemsLab/pm-engine
+    bibtex: ./papers/pm-engine/bib.txt
+    image: ./papers/pm-engine/micro.png
+    detail: https://ieeexplore.ieee.org/abstract/document/10091894
+    # notes: Accepted
+    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
+
+  - title: "ZBTree: A Fast and Scalable B+-Tree for Persistent Memory"
+    authors: Wenkui Che*, Zhiwen Chen*, Daokun Hu, Jianhua Sun, Hao Chen
+    conference_short: TKDE
+    conference: IEEE Transactions on Knowledge and Data Engineering <strong>(TKDE)</strong>.
+    pdf: https://ieeexplore.ieee.org/abstract/document/10638243
+    code: https://github.com/HNUSystemsLab/ZBTree
+    bibtex: ./papers/ZBTree/bib.txt
+    image: ./papers/ZBTree/micro.png
+    detail: https://ieeexplore.ieee.org/abstract/document/10638243
+    # notes: Accepted
+    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
+
+  - title: "Address Randomization for Dynamic Memory Allocators on the GPU"
+    authors: Can Peng, Chenlin Huang, Daokun Hu, Di Bang, Jianhua Sun, Hao Chen, Xionghu Zhong
+    conference_short: HPCC
+    conference: IEEE International Conference on High Performance Computing and Communications <strong>(HPCC)</strong>.
+    pdf: https://ieeexplore.ieee.org/abstract/document/8855701
+    # code: https://github.com/HNUSystemsLab/ZBTree
+    bibtex: ./papers/HPCC1/bib.txt
+    image: ./papers/HPCC1/micro.png
+    detail: https://ieeexplore.ieee.org/abstract/document/8855701
+    # notes: Accepted
+    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
+
+  - title: "A Fast and Secure GPU Memory Allocator"
+    authors: Jiang Wu, Bang Di, Jianhua Sun, Hao Chen, Xionghu Zhong, DaoKun Hu, Chenlin Huang
+    conference_short: HPCC
+    conference: IEEE International Conference on High Performance Computing and Communications <strong>(HPCC)</strong>.
+    pdf: https://ieeexplore.ieee.org/abstract/document/8855451
+    # code: https://github.com/HNUSystemsLab/ZBTree
+    bibtex: ./papers/HPCC2/bib.txt
+    image: ./papers/HPCC2/micro.png
+    detail: https://ieeexplore.ieee.org/abstract/document/8855451
+    # notes: Accepted
+    # page: https://dl.acm.org/doi/10.1145/3514221.3517884

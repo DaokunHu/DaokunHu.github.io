@@ -1,0 +1,11 @@
+@INPROCEEDINGS{8855451,
+  author={Wu, Jiang and Di, Bang and Sun, Jianhua and Chen, Hao and Zhong, Xionghu and Hu, DaoKun and Huang, Chenlin},
+  booktitle={2019 IEEE 21st International Conference on High Performance Computing and Communications; IEEE 17th International Conference on Smart City; IEEE 5th International Conference on Data Science and Systems (HPCC/SmartCity/DSS)}, 
+  title={A Fast and Secure GPU Memory Allocator}, 
+  year={2019},
+  volume={},
+  number={},
+  pages={146-153},
+  keywords={Graphics processing units;Resource management;Instruction sets;Dynamic scheduling;Security;Memory management;Real-time systems;Dynamic Memory Allocation, CUDA, Buffer Overflow, GPGPU},
+  doi={10.1109/HPCC/SmartCity/DSS.2019.00035}
+}
