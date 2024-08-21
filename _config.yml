@@ -18,6 +18,10 @@ google_scholar: https://scholar.google.com/citations?user=p5oGQb4AAAAJ
 github_link: https://github.com/Dookoen
 # linkedin: https://www.linkedin.com/
 # twitter: https://twitter.com/
+dblp: https://dblp.org/pid/250/0478.html
+orcid: https://orcid.org/0009-0002-5538-0517
+
+
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
@@ -31,7 +35,7 @@ enable_footnote: false
 
 # Auto Dark Mode
 # You may use the option to disable the automatic dark theme
-auto_dark_mode: true
+auto_dark_mode: false
 
 # Font
 # You can use this option to choose between Serif or Sans Serif fonts.

@@ -19,7 +19,7 @@ main:
     code: https://github.com/HNUSystemsLab/HashEvaluation
     bibtex: ./papers/HashBench/bib.txt
     image: ./papers/HashBench/micro.png
-    detail: ./papers/HashBench/paper.html
+    detail: https://dl.acm.org/doi/abs/10.14778/3446095.3446101
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
