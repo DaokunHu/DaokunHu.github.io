@@ -8,6 +8,9 @@ main:
     bibtex: ./papers/Halo/bib.txt
     image: ./papers/Halo/micro.png
     detail: ./papers/Halo/paper.html
+    google_paper_id: "p5oGQb4AAAAJ:qjMakFHDy7sC"
+    cites: 28
+    google_id: p5oGQb4AAAAJ  
     # notes: Published
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
@@ -20,6 +23,9 @@ main:
     bibtex: ./papers/HashBench/bib.txt
     image: ./papers/HashBench/micro.png
     detail: https://dl.acm.org/doi/abs/10.14778/3446095.3446101
+    google_paper_id: "p5oGQb4AAAAJ:qjMakFHDy7sC"
+    cites: 45
+    google_id: p5oGQb4AAAAJ      
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 

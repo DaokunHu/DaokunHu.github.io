@@ -16,7 +16,11 @@
     {% endif %}
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-      <div class="title"><a href="{{ link.detail }}">{{ link.title }}</a></div>
+      <div class="title"><a href="{{ link.detail }}">{{ link.title }}</a>
+      {% if link.cites %}
+      <a href='https://scholar.google.com/citations?user={{link.google_id}}'><img src="https://img.shields.io/badge/{{link.cites}}-blue?logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
+      {% endif %}
+      </div>
       <div class="author">{{ link.authors }}</div>
       <div class="periodical"><em>{{ link.conference }}</em>
       </div>
