@@ -21,7 +21,29 @@
       <a href='https://scholar.google.com/citations?user={{link.google_id}}'><img src="https://img.shields.io/badge/{{link.cites}}-blue?logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
       {% endif %}
       </div>
-      <div class="author">{{ link.authors }}</div>
+      <div class="author">
+      {% for author in link.authors%}
+        {%if forloop.first%}
+        {%else%}
+        ,&nbsp;
+        {%endif%}
+        {% assign found=false %}
+        {% for wb in site.data.publications.website%}
+          {% for wbb in wb %}
+            {% if wbb contains author %}
+              {% assign name=wbb[0] %}
+              {% assign web=wbb[1] %}
+              {% assign found=true %}
+            {% endif %}
+          {% endfor %}
+        {% endfor %}
+        {% if found == true %}
+          <a href="{{web}}">{{name}}</a><i class="fas fa-external-link-alt" style="font-size:0.5rem"></i>
+        {% else %}
+          {{author}}
+        {% endif %}
+      {% endfor %}
+      </div>
       <div class="periodical"><em>{{ link.conference }}</em>
       </div>
     <div class="links">
