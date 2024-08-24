@@ -1,6 +1,10 @@
+owner:
+  - Daokun Hu
+  - Daokun Hu*
+
 website: 
-  - Daokun Hu*: https://dookoen.com
-  - Daokun Hu: https://dookoen.com
+  # - Daokun Hu*: https://dookoen.com
+  # - Daokun Hu: https://dookoen.com
   - Hao Chen*: https://www.aimlab.org/haochen
   - Hao Chen: https://www.aimlab.org/haochen
 
@@ -19,10 +23,9 @@ main:
     code: https://github.com/HNUSystemsLab/Halo
     bibtex: ./papers/Halo/bib.txt
     image: ./papers/Halo/micro.png
-    detail: ./papers/Halo/paper.html
-    google_paper_id: "p5oGQb4AAAAJ:qjMakFHDy7sC"
+    #detail: ./papers/Halo/paper.html
+    detail: https://dl.acm.org/doi/10.1145/3514221.3517884
     cites: 28
-    google_id: p5oGQb4AAAAJ  
     # notes: Published
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
@@ -40,9 +43,7 @@ main:
     bibtex: ./papers/HashBench/bib.txt
     image: ./papers/HashBench/micro.png
     detail: https://dl.acm.org/doi/abs/10.14778/3446095.3446101
-    google_paper_id: "p5oGQb4AAAAJ:qjMakFHDy7sC"
-    cites: 45
-    google_id: p5oGQb4AAAAJ      
+    cites: 45  
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
@@ -143,7 +144,7 @@ main:
       - Jianhua Sun
       - Hao Chen
       - Xionghu Zhong
-      - DaoKun Hu
+      - Daokun Hu
       - Chenlin Huang
     conference_short: HPCC
     conference: IEEE International Conference on High Performance Computing and Communications <strong>(HPCC)</strong>.

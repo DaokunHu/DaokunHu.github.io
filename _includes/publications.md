@@ -18,7 +18,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
       <div class="title"><a href="{{ link.detail }}">{{ link.title }}</a>
       {% if link.cites %}
-      <a href='https://scholar.google.com/citations?user={{link.google_id}}'><img src="https://img.shields.io/badge/{{link.cites}}-blue?logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
+      <a href='{{site.google_scholar}}'><img src="https://img.shields.io/badge/{{link.cites}}-blue?logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
       {% endif %}
       </div>
       <div class="author">
@@ -28,6 +28,7 @@
         ,&nbsp;
         {%endif%}
         {% assign found=false %}
+	{% assign owner=false%}
         {% for wb in site.data.publications.website%}
           {% for wbb in wb %}
             {% if wbb contains author %}
@@ -37,9 +38,20 @@
             {% endif %}
           {% endfor %}
         {% endfor %}
+
+        {% for ows in site.data.publications.owner%}
+          {% for ow in ows %}
+            {% if ow contains author %}
+              {% assign owner=true %}
+            {% endif %}
+          {% endfor %}
+        {% endfor %}
+
         {% if found == true %}
           <a href="{{web}}">{{name}}</a><i class="fas fa-external-link-alt" style="font-size:0.5rem"></i>
-        {% else %}
+        {% elsif owner==true %}
+	  <b>{{author}}</b>
+        {%else%}
           {{author}}
         {% endif %}
       {% endfor %}
