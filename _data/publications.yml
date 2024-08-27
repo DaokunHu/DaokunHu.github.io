@@ -26,6 +26,7 @@ main:
     #detail: ./papers/Halo/paper.html
     detail: https://dl.acm.org/doi/10.1145/3514221.3517884
     cites: 28
+    source_code: HNUSystemsLab/Halo
     # notes: Published
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
@@ -44,6 +45,7 @@ main:
     image: ./papers/HashBench/micro.png
     detail: https://dl.acm.org/doi/abs/10.14778/3446095.3446101
     cites: 45  
+    source_code: HNUSystemsLab/HashEvaluation
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
@@ -61,6 +63,8 @@ main:
     bibtex: ./papers/VLDBJ-Hash/bib.txt
     image: ./papers/VLDBJ-Hash/micro.png
     detail: https://link.springer.com/article/10.1007/s00778-023-00812-1
+    source_code: HNUSystemsLab/HashEvaluation
+    cites: 2
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
@@ -80,6 +84,8 @@ main:
     bibtex: ./papers/TLB-pilot/bib.txt
     image: ./papers/TLB-pilot/micro.png
     detail: https://dl.acm.org/doi/full/10.1145/3491218
+    source_code: qzpm7193/TLB_pilot
+    cites: 7
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
@@ -98,6 +104,8 @@ main:
     bibtex: ./papers/pm-engine/bib.txt
     image: ./papers/pm-engine/micro.png
     detail: https://ieeexplore.ieee.org/abstract/document/10091894
+    source_code: HNUSystemsLab/pm-engine
+    cites: 1
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
@@ -115,6 +123,8 @@ main:
     bibtex: ./papers/ZBTree/bib.txt
     image: ./papers/ZBTree/micro.png
     detail: https://ieeexplore.ieee.org/abstract/document/10638243
+    source_code: HNUSystemsLab/ZBTree  
+    cites: 0
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
@@ -134,7 +144,8 @@ main:
     bibtex: ./papers/HPCC1/bib.txt
     image: ./papers/HPCC1/micro.png
     detail: https://ieeexplore.ieee.org/abstract/document/8855701
-    # notes: Accepted
+    cites: 3
+    # notes: 2019
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
   - title: "A Fast and Secure GPU Memory Allocator"
@@ -153,5 +164,6 @@ main:
     bibtex: ./papers/HPCC2/bib.txt
     image: ./papers/HPCC2/micro.png
     detail: https://ieeexplore.ieee.org/abstract/document/8855451
+    cites: 1
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884

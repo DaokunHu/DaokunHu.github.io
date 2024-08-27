@@ -9,7 +9,7 @@
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     {% if link.image %} 
-    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" style="width=100;height=40%">
+    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" style="width=100px;height=40%">
     {% endif %}
     {% if link.conference_short %} 
     <abbr class="badge">{{ link.conference_short }}</abbr>
@@ -19,6 +19,9 @@
       <div class="title"><a href="{{ link.detail }}">{{ link.title }}</a>
       {% if link.cites %}
       <a href='{{site.google_scholar}}'><img src="https://img.shields.io/badge/{{link.cites}}-blue?logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
+      {% endif %}
+      {% if link.source_code %}
+      <a href="https://github.com/{{link.source_code}}"><img src="https://img.shields.io/github/stars/{{link.source_code}}?style=social" alt=""></a>      
       {% endif %}
       </div>
       <div class="author">
