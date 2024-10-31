@@ -21,7 +21,7 @@
       <a href='{{site.google_scholar}}'><img src="https://img.shields.io/badge/{{link.cites}}-blue?logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
       {% endif %}
       {% if link.source_code %}
-      <a href="https://github.com/{{link.source_code}}"><img src="https://img.shields.io/github/stars/{{link.source_code}}?style=social" alt=""></a>      
+      <a href="https://github.com/{{link.source_code}}"><img src="https://img.shields.io/github/stars/{{link.source_code}}?style=flat&logo=github" alt=""></a>      
       {% endif %}
       </div>
       <div class="author">
@@ -41,7 +41,6 @@
             {% endif %}
           {% endfor %}
         {% endfor %}
-
         {% for ows in site.data.publications.owner%}
           {% for ow in ows %}
             {% if ow contains author %}
@@ -49,7 +48,6 @@
             {% endif %}
           {% endfor %}
         {% endfor %}
-
         {% if found == true %}
           <a href="{{web}}">{{name}}</a><i class="fas fa-external-link-alt" style="font-size:0.5rem"></i>
         {% elsif owner==true %}
