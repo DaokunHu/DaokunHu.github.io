@@ -10,6 +10,24 @@ website:
 
 
 main:
+  #  - title: "OLTP Engines on Modern Storage Architectures"
+  #   authors: 
+  #     - Daokun Hu
+  #     - Quqing Xu
+  #     - Chuanhui Yang
+  #   conference_short: SIGMOD
+  #   conference: Proceedings of the 2025 International Conference on Management of Data <strong>(SIGMOD)</strong>, 2025.
+  #   pdf: https://dl.acm.org/doi/10.1145/3722212.3725633
+  #   # code: https://github.com/HNUSystemsLab/Halo
+  #   bibtex: ./papers/Halo/bib.txt
+  #   image: ./papers/Halo/micro.png
+  #   #detail: ./papers/Halo/paper.html
+  #   detail: https://dl.acm.org/doi/10.1145/3722212.3725633
+  #   cites: 28
+  #   source_code: HNUSystemsLab/Halo
+  #   # notes: Published
+  #   # page: https://dl.acm.org/doi/10.1145/3722212.3725633
+ 
   - title: "Halo: A Hybrid PMem-DRAM Persistent Hash Index with Fast Recovery"
     authors: 
       - Daokun Hu*
@@ -25,7 +43,7 @@ main:
     image: ./papers/Halo/micro.png
     #detail: ./papers/Halo/paper.html
     detail: https://dl.acm.org/doi/10.1145/3514221.3517884
-    cites: 28
+    cites: 36
     source_code: HNUSystemsLab/Halo
     # notes: Published
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
@@ -44,7 +62,7 @@ main:
     bibtex: ./papers/HashBench/bib.txt
     image: ./papers/HashBench/micro.png
     detail: https://dl.acm.org/doi/abs/10.14778/3446095.3446101
-    cites: 45  
+    cites: 55  
     source_code: HNUSystemsLab/HashEvaluation
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
@@ -64,7 +82,7 @@ main:
     image: ./papers/VLDBJ-Hash/micro.png
     detail: https://link.springer.com/article/10.1007/s00778-023-00812-1
     source_code: HNUSystemsLab/HashEvaluation
-    cites: 2
+    cites: 3
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
@@ -105,7 +123,7 @@ main:
     image: ./papers/pm-engine/micro.png
     detail: https://ieeexplore.ieee.org/abstract/document/10091894
     source_code: HNUSystemsLab/pm-engine
-    cites: 1
+    cites: 2
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
@@ -164,6 +182,6 @@ main:
     bibtex: ./papers/HPCC2/bib.txt
     image: ./papers/HPCC2/micro.png
     detail: https://ieeexplore.ieee.org/abstract/document/8855451
-    cites: 1
+    cites: 3
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884

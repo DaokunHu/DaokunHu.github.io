@@ -5,5 +5,5 @@ Gemfile.lock
 .DS_Store
 .jekyll-cache
 git-update.sh
-dookoen.com_public.crt
-dookoen.com.key
+daokunhu.com_public.crt
+daokunhu.com.key

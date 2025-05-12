@@ -15,7 +15,7 @@ email: daokunhu@hnu.edu.cn hudaokun.hdk@antgroup.com
 # If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/citations?user=p5oGQb4AAAAJ
 # cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/Dookoen
+github_link: https://github.com/DaokunHu
 # linkedin: https://www.linkedin.com/
 # twitter: https://twitter.com/
 dblp: https://dblp.org/pid/250/0478.html
@@ -25,9 +25,9 @@ orcid: https://orcid.org/0009-0002-5538-0517
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./dookoen.png
-favicon: ./dookoen_circle.png
-favicon_dark: ./dookoen_circle.png
+avatar: ./dk.png
+favicon: ./dk_circle.png
+favicon_dark: ./dk_circle.png
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
