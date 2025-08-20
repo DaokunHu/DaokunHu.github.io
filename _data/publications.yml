@@ -5,29 +5,99 @@ owner:
 website: 
   # - Daokun Hu*: https://dookoen.com
   # - Daokun Hu: https://dookoen.com
-  - Hao Chen*: https://www.aimlab.org/haochen
-  - Hao Chen: https://www.aimlab.org/haochen
+  # - Hao Chen*: https://www.aimlab.org/haochen
+  # - Hao Chen: https://www.aimlab.org/haochen
 
 
 main:
-  #  - title: "OLTP Engines on Modern Storage Architectures"
-  #   authors: 
-  #     - Daokun Hu
-  #     - Quqing Xu
-  #     - Chuanhui Yang
-  #   conference_short: SIGMOD
-  #   conference: Proceedings of the 2025 International Conference on Management of Data <strong>(SIGMOD)</strong>, 2025.
-  #   pdf: https://dl.acm.org/doi/10.1145/3722212.3725633
-  #   # code: https://github.com/HNUSystemsLab/Halo
-  #   bibtex: ./papers/Halo/bib.txt
-  #   image: ./papers/Halo/micro.png
-  #   #detail: ./papers/Halo/paper.html
-  #   detail: https://dl.acm.org/doi/10.1145/3722212.3725633
-  #   cites: 28
-  #   source_code: HNUSystemsLab/Halo
-  #   # notes: Published
-  #   # page: https://dl.acm.org/doi/10.1145/3722212.3725633
+  - title: "OLTP Engines on Modern Storage Architectures"
+    authors: 
+      - Daokun Hu
+      - Quqing Xu
+      - Chuanhui Yang
+    conference_short: SIGMOD
+    conference: Companion of the 2025 International Conference on Management of Data <strong>(SIGMOD)</strong>, 2025.
+    pdf: https://dl.acm.org/doi/pdf/10.1145/3722212.3725633
+    # code: https://github.com/HNUSystemsLab/Halo
+    bibtex: ./papers/Tutorial_OLTP/bib.txt
+    image: ./papers/Tutorial_OLTP/micro.png
+    #detail: ./papers/Halo/paper.html
+    detail: https://dl.acm.org/doi/10.1145/3722212.3725633
+    cites: 0
+    date: 20250622
+    contribution: 0
+    # source_code: HNUSystemsLab/Halo
+    # notes: Published
+    # page: https://dl.acm.org/doi/10.1145/3722212.3725633
  
+  - title: "ZBTree: A Fast and Scalable B+-Tree for Persistent Memory"
+    authors: 
+      - Wenkui Che*
+      - Zhiwen Chen*
+      - Daokun Hu
+      - Jianhua Sun
+      - Hao Chen
+    conference_short: TKDE
+    conference: IEEE Transactions on Knowledge and Data Engineering <strong>(TKDE)</strong>, 2024. 
+    pdf: https://ieeexplore.ieee.org/abstract/document/10638243
+    code: https://github.com/HNUSystemsLab/ZBTree
+    bibtex: ./papers/ZBTree/bib.txt
+    image: ./papers/ZBTree/micro.png
+    detail: https://ieeexplore.ieee.org/abstract/document/10638243
+    source_code: HNUSystemsLab/ZBTree  
+    cites: 1
+    date: 20240816
+    contribution: 3
+    # notes: Accepted
+    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
+
+
+  - title: "A quantitative evaluation of persistent memory hash indexes"
+    authors: 
+      - Zhiwen Chen*
+      - Daokun Hu*
+      - Wenkui Che
+      - Jianhua Sun
+      - Hao Chen  
+    conference_short: VLDBJ
+    conference: The VLDB Journal. Volume 33, pages 375-397, 2024.
+    pdf: https://link.springer.com/article/10.1007/s00778-023-00812-1
+    code: https://github.com/HNUSystemsLab/HashEvaluation
+    bibtex: ./papers/VLDBJ-Hash/bib.txt
+    image: ./papers/VLDBJ-Hash/micro.png
+    detail: https://link.springer.com/article/10.1007/s00778-023-00812-1
+    source_code: HNUSystemsLab/HashEvaluation
+    cites: 4
+    date: 20230909
+    contribution: 1
+    # notes: Accepted
+    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
+
+
+  - title: "On the performance intricacies of persistent memory aware storage engines"
+    authors: 
+      - Zhiwen Chen* 
+      - Wenkui Che*
+      - Daokun Hu
+      - Xin He
+      - Jianhua Sun
+      - Hao Chen 
+    conference_short: TKDE
+    conference: IEEE Transactions on Knowledge and Data Engineering <strong>(TKDE)</strong>, 2023.
+    pdf: https://ieeexplore.ieee.org/abstract/document/10091894
+    code: https://github.com/HNUSystemsLab/pm-engine
+    bibtex: ./papers/pm-engine/bib.txt
+    image: ./papers/pm-engine/micro.png
+    detail: https://ieeexplore.ieee.org/abstract/document/10091894
+    source_code: HNUSystemsLab/pm-engine
+    cites: 3
+    date: 20230404
+    contribution: 3
+    # notes: Accepted
+    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
+
+
+
   - title: "Halo: A Hybrid PMem-DRAM Persistent Hash Index with Fast Recovery"
     authors: 
       - Daokun Hu*
@@ -43,10 +113,36 @@ main:
     image: ./papers/Halo/micro.png
     #detail: ./papers/Halo/paper.html
     detail: https://dl.acm.org/doi/10.1145/3514221.3517884
-    cites: 36
+    cites: 38
+    date: 20220611
+    contribution: 0
     source_code: HNUSystemsLab/Halo
     # notes: Published
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
+
+  - title: "TLB-pilot: Mitigating TLB Contention Attack on GPUs with Microarchitecture-Aware Scheduling"
+    authors: 
+      - Bang Di*
+      - Daokun Hu* 
+      - Zhen Xie 
+      - Jianhua Sun
+      - Hao Chen
+      - Jinkui Ren
+      - Dong Li  
+    conference_short: TACO
+    conference: ACM Transactions on Architecture and Code Optimization <strong>(TACO)</strong>, 2022.
+    pdf: https://dl.acm.org/doi/full/10.1145/3491218
+    code: https://github.com/qzpm7193/TLB_pilot
+    bibtex: ./papers/TLB-pilot/bib.txt
+    image: ./papers/TLB-pilot/micro.png
+    detail: https://dl.acm.org/doi/full/10.1145/3491218
+    source_code: qzpm7193/TLB_pilot
+    cites: 9
+    date: 20211206
+    contribution: 1
+    # notes: Accepted
+    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
+
 
   - title: "Persistent memory hash indexes: an experimental evaluation"
     authors: 
@@ -62,89 +158,37 @@ main:
     bibtex: ./papers/HashBench/bib.txt
     image: ./papers/HashBench/micro.png
     detail: https://dl.acm.org/doi/abs/10.14778/3446095.3446101
-    cites: 55  
+    cites: 57  
     source_code: HNUSystemsLab/HashEvaluation
+    date: 20210101
+    contribution: 0
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
-
-  - title: "A quantitative evaluation of persistent memory hash indexes"
+  
+  
+  - title: "A Fast and Secure GPU Memory Allocator"
     authors: 
-      - Zhiwen Chen*
-      - Daokun Hu*
-      - Wenkui Che
+      - Jiang Wu
+      - Bang Di
       - Jianhua Sun
-      - Hao Chen  
-    conference_short: VLDBJ
-    conference: The VLDB Journal.
-    pdf: https://link.springer.com/article/10.1007/s00778-023-00812-1
-    code: https://github.com/HNUSystemsLab/HashEvaluation
-    bibtex: ./papers/VLDBJ-Hash/bib.txt
-    image: ./papers/VLDBJ-Hash/micro.png
-    detail: https://link.springer.com/article/10.1007/s00778-023-00812-1
-    source_code: HNUSystemsLab/HashEvaluation
+      - Hao Chen
+      - Xionghu Zhong
+      - Daokun Hu
+      - Chenlin Huang
+    conference_short: HPCC
+    conference: IEEE International Conference on High Performance Computing and Communications <strong>(HPCC)</strong>, 2019.
+    pdf: https://ieeexplore.ieee.org/abstract/document/8855451
+    # code: https://github.com/HNUSystemsLab/ZBTree
+    bibtex: ./papers/HPCC2/bib.txt
+    image: ./papers/HPCC2/micro.png
+    detail: https://ieeexplore.ieee.org/abstract/document/8855451
     cites: 3
+    date: 20190810
+    contribution: 6
     # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
-  - title: "TLB-pilot: Mitigating TLB Contention Attack on GPUs with Microarchitecture-Aware Scheduling"
-    authors: 
-      - Bang Di*
-      - Daokun Hu* 
-      - Zhen Xie 
-      - Jianhua Sun
-      - Hao Chen
-      - Jinkui Ren
-      - Dong Li  
-    conference_short: TACO
-    conference: ACM Transactions on Architecture and Code Optimization <strong>(TACO)</strong>.
-    pdf: https://dl.acm.org/doi/full/10.1145/3491218
-    code: https://github.com/qzpm7193/TLB_pilot
-    bibtex: ./papers/TLB-pilot/bib.txt
-    image: ./papers/TLB-pilot/micro.png
-    detail: https://dl.acm.org/doi/full/10.1145/3491218
-    source_code: qzpm7193/TLB_pilot
-    cites: 8
-    # notes: Accepted
-    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
-  - title: "On the performance intricacies of persistent memory aware storage engines"
-    authors: 
-      - Zhiwen Chen* 
-      - Wenkui Che*
-      - Daokun Hu
-      - Xin He
-      - Jianhua Sun
-      - Hao Chen 
-    conference_short: TKDE
-    conference: IEEE Transactions on Knowledge and Data Engineering <strong>(TKDE)</strong>.
-    pdf: https://ieeexplore.ieee.org/abstract/document/10091894
-    code: https://github.com/HNUSystemsLab/pm-engine
-    bibtex: ./papers/pm-engine/bib.txt
-    image: ./papers/pm-engine/micro.png
-    detail: https://ieeexplore.ieee.org/abstract/document/10091894
-    source_code: HNUSystemsLab/pm-engine
-    cites: 2
-    # notes: Accepted
-    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
-
-  - title: "ZBTree: A Fast and Scalable B+-Tree for Persistent Memory"
-    authors: 
-      - Wenkui Che*
-      - Zhiwen Chen*
-      - Daokun Hu
-      - Jianhua Sun
-      - Hao Chen
-    conference_short: TKDE
-    conference: IEEE Transactions on Knowledge and Data Engineering <strong>(TKDE)</strong>.
-    pdf: https://ieeexplore.ieee.org/abstract/document/10638243
-    code: https://github.com/HNUSystemsLab/ZBTree
-    bibtex: ./papers/ZBTree/bib.txt
-    image: ./papers/ZBTree/micro.png
-    detail: https://ieeexplore.ieee.org/abstract/document/10638243
-    source_code: HNUSystemsLab/ZBTree  
-    cites: 0
-    # notes: Accepted
-    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
 
   - title: "Address Randomization for Dynamic Memory Allocators on the GPU"
     authors: 
@@ -156,32 +200,14 @@ main:
       - Hao Chen
       - Xionghu Zhong
     conference_short: HPCC
-    conference: IEEE International Conference on High Performance Computing and Communications <strong>(HPCC)</strong>.
+    conference: IEEE International Conference on High Performance Computing and Communications <strong>(HPCC)</strong>, 2019.
     pdf: https://ieeexplore.ieee.org/abstract/document/8855701
     # code: https://github.com/HNUSystemsLab/ZBTree
     bibtex: ./papers/HPCC1/bib.txt
     image: ./papers/HPCC1/micro.png
     detail: https://ieeexplore.ieee.org/abstract/document/8855701
     cites: 3
+    date: 20190811
+    contribution: 3
     # notes: 2019
-    # page: https://dl.acm.org/doi/10.1145/3514221.3517884
-
-  - title: "A Fast and Secure GPU Memory Allocator"
-    authors: 
-      - Jiang Wu
-      - Bang Di
-      - Jianhua Sun
-      - Hao Chen
-      - Xionghu Zhong
-      - Daokun Hu
-      - Chenlin Huang
-    conference_short: HPCC
-    conference: IEEE International Conference on High Performance Computing and Communications <strong>(HPCC)</strong>.
-    pdf: https://ieeexplore.ieee.org/abstract/document/8855451
-    # code: https://github.com/HNUSystemsLab/ZBTree
-    bibtex: ./papers/HPCC2/bib.txt
-    image: ./papers/HPCC2/micro.png
-    detail: https://ieeexplore.ieee.org/abstract/document/8855451
-    cites: 3
-    # notes: Accepted
     # page: https://dl.acm.org/doi/10.1145/3514221.3517884
