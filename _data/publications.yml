@@ -10,6 +10,31 @@ website:
 
 
 main:
+  - title: "LCL+: a Lock Chain Length-based Distributed Deadlock Detection and Resolution Service Built for OceanBase"
+    authors: 
+      - Zhenkun Yang
+      - Chen Qian
+      - Xuwang Teng
+      - Fanyu Kong
+      - Fusheng Han
+      - Quanqing Xu
+      - Daokun Hu
+    conference_short: TOCS
+    conference: ACM Transactions on Computer Systems <strong>(TOCS)</strong>, 2025.
+    pdf: https://dl.acm.org/doi/pdf/10.1145/3768621
+    # code: https://github.com/HNUSystemsLab/Halo
+    bibtex: ./papers/LCL/bib.txt
+    image: ./papers/LCL/image.png
+    #detail: ./papers/Halo/paper.html
+    detail: https://dl.acm.org/doi/10.1145/3768621
+    cites: 0
+    date: 20250813
+    contribution: 7
+    # source_code: HNUSystemsLab/Halo
+    # notes: Published
+    # page: https://dl.acm.org/doi/10.1145/3722212.3725633
+
+
   - title: "OLTP Engines on Modern Storage Architectures"
     authors: 
       - Daokun Hu

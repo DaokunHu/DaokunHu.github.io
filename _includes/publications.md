@@ -1,9 +1,9 @@
 <h2 id="publications" style="margin: 2px 0px -15px; display: flex; align-items: center;">
   Publications&emsp;&emsp;
   <div class="sort-controls ml-3" style="display: flex; gap: 12px;">
-    <button class="sort-btn" data-sort="date" data-direction="desc">Date <span class="sort-arrow">↓</span></button>
+    <button class="sort-btn active" data-sort="date" data-direction="asc">Date <span class="sort-arrow">↓</span></button>
     <button class="sort-btn" data-sort="cites" data-direction="desc">Cites <span class="sort-arrow">↓</span></button>
-    <button class="sort-btn active" data-sort="contribution" data-direction="asc">Contribution <span class="sort-arrow">↓</span></button>
+    <button class="sort-btn" data-sort="contribution" data-direction="asc">Contribution <span class="sort-arrow">↓</span></button>
   </div>
 </h2>
 
