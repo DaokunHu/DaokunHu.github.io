@@ -10,6 +10,30 @@ website:
 
 
 main:
+  - title: "Hemu: A Scalable In-Memory Key-Value Cache for Modern Storages"
+    authors:
+      - Daokun Hu*
+      - Zhiwen Chen*
+      - Wenkui Che
+      - Jianhua Sun
+      - Hao Chen
+      - Quanqing Xu
+      - Chuanhui Yang
+      - Gang Chen
+    conference_short: SIGMOD
+    conference: Proceedings of the ACM on Management of Data <strong>(SIGMOD)</strong>, 2026.
+    pdf: https://dl.acm.org/doi/pdf/10.1145/3856350
+    code: https://github.com/DaokunHu/Hemu
+    bibtex: ./papers/Hemu/bib.txt
+    image: ./papers/Hemu/image.png
+    detail: https://dl.acm.org/doi/10.1145/3856350
+    source_code: DaokunHu/Hemu
+    cites: 0
+    date: 20261210
+    contribution: 0
+    # notes: Published
+
+
   - title: "LCL+: a Lock Chain Length-based Distributed Deadlock Detection and Resolution Service Built for OceanBase"
     authors: 
       - Zhenkun Yang

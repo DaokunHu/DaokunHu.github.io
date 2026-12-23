@@ -1,2 +1,4 @@
-pkill -f jekyll
-bundle exec jekyll serve -H 0.0.0.0 -P 443 --detach --ssl-key daokunhu.com.key --ssl-cert daokunhu.com_public.crt
+#!/usr/bin/env bash
+# The site is now served by Nginx with a Let's Encrypt certificate.
+# Jekyll only compiles static files into _site/; run this after editing content.
+exec "$(dirname "$0")/deploy/build.sh"

@@ -4,6 +4,9 @@ position: PostDoc
 affiliation: Ant Group & Zhejiang University
 email: daokunhu@hnu.edu.cn hudaokun.hdk@antgroup.com
 
+# Repository (used by jekyll-github-metadata, avoids build error without GitHub API token)
+repository: DaokunHu/homepage
+
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
 
@@ -59,3 +62,7 @@ exclude:
   - README_de.md
   - LICENSE
   - minimal-light.gemspec
+  - vendor
+  - run.sh
+  - log.txt
+  - deploy

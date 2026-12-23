@@ -1,0 +1,17 @@
+@article{hu2026hemu,
+  title     = {{Hemu}: A Scalable In-Memory Key-Value Cache for Modern Storages},
+  author    = {Hu, Daokun and Chen, Zhiwen and Che, Wenkui and Sun, Jianhua and Chen, Hao and Xu, Quanqing and Yang, Chuanhui and Chen, Gang},
+  journal   = {Proceedings of the ACM on Management of Data},
+  volume    = {4},
+  number    = {6},
+  articleno = {355},
+  numpages  = {25},
+  pages     = {1--25},
+  year      = {2026},
+  month     = dec,
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  issn      = {2836-6573},
+  doi       = {10.1145/3856350},
+  url       = {https://doi.org/10.1145/3856350}
+}
