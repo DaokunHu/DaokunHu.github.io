@@ -1,21 +1,21 @@
 ---
 layout: paper
 author:
-  - key1*: 
-        value1
-  - key2: 
-        value2
-title: Blogging Like a Hacker
-conf_link: https://dl.acm.org/doi/proceedings/10.1145/3617232
-conf_name: The Twelfth International Conference on Learning Representations (ICLR) 2024
-paper_link:  https://dl.acm.org/doi/proceedings/10.1145/3617232
-code_link: https://dl.acm.org/doi/proceedings/10.1145/3617232
+  - Daokun Hu*: Hunan University
+  - Zhiwen Chen*: Hunan University
+  - Jianbing Wu: Hunan University
+  - Jianhua Sun: Hunan University
+  - Hao Chen: Hunan University
+
+title: "Persistent Memory Hash Indexes: An Experimental Evaluation"
+conf_link: https://dl.acm.org/journal/pvldb
+conf_name: Proceedings of the VLDB Endowment (VLDB), 2021
+paper_link: https://dl.acm.org/doi/10.14778/3446095.3446101
+code_link: https://github.com/HNUSystemsLab/HashEvaluation
 ---
-# This is the base Jekyll theme. 
-## This is the base Jekyll theme. 
-### This is the base Jekyll theme. 
-#### This is the base Jekyll theme. 
-##### This is the base Jekyll theme. 
+## ABSTRACT
+Persistent memory (PM) is increasingly being leveraged to build hash-based indexing structures featuring cheap persistence, high performance, and instant recovery, especially with the recent release of Intel Optane DC Persistent Memory Modules. However, most of them are evaluated on DRAM-based emulators with unreal assumptions, or focus on the evaluation of specific metrics with important properties sidestepped. Thus, it is essential to understand how well the proposed hash indexes perform on real PM and how they differentiate from each other if a wider range of performance metrics are considered.
 
+To this end, this paper provides a comprehensive evaluation of persistent hash tables. In particular, we focus on the evaluation of six state-of-the-art hash tables including Level hashing, CCEH, Dash, PCLHT, Clevel, and SOFT, with real PM hardware. Our evaluation was conducted using a unified benchmarking framework and representative workloads. Besides characterizing common performance properties, we also explore how hardware configurations (such as PM bandwidth, CPU instructions, and NUMA) affect the performance of PM-based hash tables. With our in-depth analysis, we identify design trade-offs and good paradigms in prior arts, and suggest desirable optimizations and directions for the future development of PM-based hash tables.
 
-
+<img src="micro.png" style="zoom: 20%;" />
