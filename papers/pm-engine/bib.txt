@@ -1,0 +1,11 @@
+@ARTICLE{10091894,
+  author={Chen, Zhiwen and Che, Wenkui and Hu, Daokun and He, Xin and Sun, Jianhua and Chen, Hao},
+  journal={IEEE Transactions on Knowledge and Data Engineering}, 
+  title={On the Performance Intricacies of Persistent Memory Aware Storage Engines}, 
+  year={2023},
+  volume={35},
+  number={10},
+  pages={10365-10382},
+  keywords={Engines;Random access memory;Metadata;Resource management;Databases;Memory management;Hardware;Persistent memory;non-volatile memory;NUMA;storage engine;memory allocator},
+  doi={10.1109/TKDE.2023.3248643}
+}

@@ -1,0 +1,11 @@
+@ARTICLE{10638243,
+  author={Che, Wenkui and Chen, Zhiwen and Hu, Daokun and Sun, Jianhua and Chen, Hao},
+  journal={IEEE Transactions on Knowledge and Data Engineering}, 
+  title={ZBTree: A Fast and Scalable B$^+$-Tree for Persistent Memory}, 
+  year={2024},
+  volume={},
+  number={},
+  pages={1-18},
+  keywords={Indexes;Random access memory;Metadata;Hardware;Throughput;Costs;Concurrency control;index;persistent memory;database},
+  doi={10.1109/TKDE.2024.3421232}
+}

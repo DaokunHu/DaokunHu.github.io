@@ -1,0 +1,17 @@
+@inproceedings{10.1145/3722212.3725633,
+author = {Hu, Daokun and Xu, Quanqing and Yang, Chuanghui},
+title = {OLTP Engines on Modern Storage Architectures},
+year = {2025},
+isbn = {9798400715648},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3722212.3725633},
+doi = {10.1145/3722212.3725633},
+abstract = {Online transaction processing (OLTP) engines are crucial components of database systems, facing significant challenges due to the rapid growth of data on the Internet. Memory-oriented OLTP engines struggle with the cost and capacity limitations of hosting large data volumes, while disk-oriented engines suffer performance degradation when their working set size exceeds available memory. Limitations in DRAM density and disk latency hinder scalability and service quality, complicating large-scale data management and transaction execution.In recent years, advancements in storage architecture, such as persistent memory, NVMe SSDs, and CXL, help alleviate these memory and I/O pressures by bridging the performance gap between DRAM and traditional block storage devices or efficiently expanding memory pools. These technologies are used to enhance and accelerate OLTP engines, with emerging storage hardware and protocols offering improved scalability and remote access.Despite these innovations, new challenges arise, requiring advanced data management strategies in dynamic environments. This tutorial provides an overview of modern OLTP engines leveraging cutting-edge storage solutions, exploring storage hierarchies, protocols, and programming models that offer insights for researchers and industry professionals. Additionally, it highlights the challenges and opportunities presented by emerging storage architectures for OLTP engines.},
+booktitle = {Companion of the 2025 International Conference on Management of Data},
+pages = {805–812},
+numpages = {8},
+keywords = {CXL, OLTP, modern storage, persistent memory},
+location = {Berlin, Germany},
+series = {SIGMOD/PODS '25}
+}

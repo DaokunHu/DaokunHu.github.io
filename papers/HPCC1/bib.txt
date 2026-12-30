@@ -1,0 +1,11 @@
+@INPROCEEDINGS{8855701,
+  author={Peng, Can and Huang, Chenlin and Hu, Daokun and Bang, Di and Sun, Jianhua and Chen, Hao and Zhong, Xionghu},
+  booktitle={2019 IEEE 21st International Conference on High Performance Computing and Communications; IEEE 17th International Conference on Smart City; IEEE 5th International Conference on Data Science and Systems (HPCC/SmartCity/DSS)}, 
+  title={Address Randomization for Dynamic Memory Allocators on the GPU}, 
+  year={2019},
+  volume={},
+  number={},
+  pages={570-577},
+  keywords={Graphics processing units;Dynamic scheduling;Instruction sets;Kernel;Security;Resource management;Heuristic algorithms;Address Randomization;Buffer Overflow;GPU;CUDA},
+  doi={10.1109/HPCC/SmartCity/DSS.2019.00088}
+  }

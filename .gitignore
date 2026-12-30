@@ -1,0 +1,15 @@
+_site
+.sass-cache
+Gemfile.lock
+*.gem
+.DS_Store
+.jekyll-cache
+.bundle
+vendor
+git-update.sh
+daokunhu.com_public.crt
+daokunhu.com.key
+
+# Local server deployment tooling (not for the public repo)
+deploy/
+run.sh

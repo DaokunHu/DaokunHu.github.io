@@ -1,0 +1,6 @@
+@article{yanglcl+,
+  title={LCL+: a Lock Chain Length-based Distributed Deadlock Detection and Resolution Service Built for OceanBase},
+  author={Yang, Zhenkun and Qian, Chen and Teng, Xuwang and Kong, Fanyu and Han, Fusheng and Xu, Quanqing and Hu, Daokun},
+  journal={ACM Transactions on Computer Systems},
+  publisher={ACM New York, NY}
+}

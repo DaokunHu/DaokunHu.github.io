@@ -1,0 +1,21 @@
+
+@article{cite-key,
+	abstract = {Persistent memory (PMem) is increasingly being leveraged to build hash-based indexing structures featuring cheap persistence, high performance, and instant recovery. Especially with the release of Intel Optane DC Persistent Memory Modules, we have witnessed a flourish in (re)designing persistent hash indexes. However, most of them are focus on the evaluation of specific metrics with important properties sidestepped. Thus, it is essential to understand how the proposed hash indexes perform under a unified testing framework and how they differentiate from each other if a wider range of performance metrics are considered. To this end, this paper provides a comprehensive evaluation of persistent hash tables. In particular, we focus on the evaluation of several state-of-the-art hash tables including CCEH, Dash, PCLHT, Clevel, Viper, Halo, SOFT, and Plush, with the second-generation PMem hardware. Our evaluation was conducted using a unified benchmarking framework and representative workloads. Besides characterizing common performance properties, we also explore how hardware configurations (such as PMem bandwidth, CPU instructions, and NUMA) affect the performance of PMem-based hash tables. With our in-depth analysis, we identify design trade-offs and good paradigms in prior arts and suggest desirable optimizations and directions for the future development of PMem-based hash tables.},
+	author = {Chen, Zhiwen and Hu, Daokun and Che, Wenkui and Sun, Jianhua and Chen, Hao},
+	date = {2024/03/01},
+	date-added = {2024-08-21 13:36:32 +0800},
+	date-modified = {2024-08-21 13:36:52 +0800},
+	doi = {10.1007/s00778-023-00812-1},
+	id = {Chen2024},
+	isbn = {0949-877X},
+	journal = {The VLDB Journal},
+	number = {2},
+	pages = {375--397},
+	rating = {4},
+	read = {0},
+	title = {A quantitative evaluation of persistent memory hash indexes},
+	url = {https://doi.org/10.1007/s00778-023-00812-1},
+	volume = {33},
+	year = {2024},
+	bdsk-url-1 = {https://doi.org/10.1007/s00778-023-00812-1}
+}
